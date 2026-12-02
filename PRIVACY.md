@@ -22,4 +22,5 @@ CLIPBOARD
 Quick Highlights writes to your clipboard only when you press C, and only with your highlights. It never reads your clipboard.
 
 CONTACT
+
 lukasfik@gmail.com
